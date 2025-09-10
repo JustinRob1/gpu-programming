@@ -1,0 +1,143 @@
+
+
+ +++++++++++++Test 0
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/0/output.raw
+Reading File Dataset/Test/0/input.raw
+Importing data and creating memory on host Elapsed Time 0.064000 in mili-seconds
+The input length is 16
+------------>Performing CPU Sort computation************* Elapsed Time 0.003000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/1/output.raw
+Reading File Dataset/Test/1/input.raw
+Importing data and creating memory on host Elapsed Time 0.059000 in mili-seconds
+The input length is 64
+------------>Performing CPU Sort computation************* Elapsed Time 0.008000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/2/output.raw
+Reading File Dataset/Test/2/input.raw
+Importing data and creating memory on host Elapsed Time 0.072000 in mili-seconds
+The input length is 93
+------------>Performing CPU Sort computation************* Elapsed Time 0.013000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/3/output.raw
+Reading File Dataset/Test/3/input.raw
+Importing data and creating memory on host Elapsed Time 0.079000 in mili-seconds
+The input length is 112
+------------>Performing CPU Sort computation************* Elapsed Time 0.014000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/4/output.raw
+Reading File Dataset/Test/4/input.raw
+Importing data and creating memory on host Elapsed Time 0.415000 in mili-seconds
+The input length is 1033
+------------>Performing CPU Sort computation************* Elapsed Time 0.166000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/5/output.raw
+Reading File Dataset/Test/5/input.raw
+Importing data and creating memory on host Elapsed Time 0.413000 in mili-seconds
+The input length is 1120
+------------>Performing CPU Sort computation************* Elapsed Time 0.216000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/6/output.raw
+Reading File Dataset/Test/6/input.raw
+Importing data and creating memory on host Elapsed Time 0.503000 in mili-seconds
+The input length is 1233
+------------>Performing CPU Sort computation************* Elapsed Time 0.212000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/7/output.raw
+Reading File Dataset/Test/7/input.raw
+Importing data and creating memory on host Elapsed Time 1.651000 in mili-seconds
+The input length is 4098
+------------>Performing CPU Sort computation************* Elapsed Time 0.809000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/8/output.raw
+Reading File Dataset/Test/8/input.raw
+Importing data and creating memory on host Elapsed Time 1.600000 in mili-seconds
+The input length is 4018
+------------>Performing CPU Sort computation************* Elapsed Time 0.783000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/9/output.raw
+Reading File Dataset/Test/9/input.raw
+Importing data and creating memory on host Elapsed Time 4.012000 in mili-seconds
+The input length is 9921
+------------>Performing CPU Sort computation************* Elapsed Time 2.276000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/9/Myoutput.raw
+
+
+ +++++++++++++Test 10
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/10/output.raw
+Reading File Dataset/Test/10/input.raw
+Importing data and creating memory on host Elapsed Time 36.662000 in mili-seconds
+The input length is 100000
+------------>Performing CPU Sort computation************* Elapsed Time 25.834000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/10/Myoutput.raw
+
+
+ +++++++++++++Test 11
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/11/output.raw
+Reading File Dataset/Test/11/input.raw
+Importing data and creating memory on host Elapsed Time 296.298000 in mili-seconds
+The input length is 1000000
+------------>Performing CPU Sort computation************* Elapsed Time 233.818000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/11/Myoutput.raw
+
+
+ +++++++++++++Test 12
+Running CPU Sort Algorithm...
+Reading File Dataset/Test/12/output.raw
+Reading File Dataset/Test/12/input.raw
+Importing data and creating memory on host Elapsed Time 2057.963000 in mili-seconds
+The input length is 10000000
+------------>Performing CPU Sort computation************* Elapsed Time 2809.863000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/12/Myoutput.raw

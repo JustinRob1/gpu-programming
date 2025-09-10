@@ -1,0 +1,240 @@
+
+
+ +++++++++++++Test 0
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/0/input.raw
+Matrix Size 16 16
+Reading File Dataset/Test/0/output.raw
+Importing data and creating memory on host Elapsed Time 0.175000 in mili-seconds
+Reading Data. Elapsed Time 0.187000 in mili-seconds
+Allocate GPU Memory Elapsed Time 149.772000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.087000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.355000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010272 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.298000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.007872 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.024000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.154000 in mili-seconds
+113.726562 Failed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/1/input.raw
+Matrix Size 32 32
+Reading File Dataset/Test/1/output.raw
+Importing data and creating memory on host Elapsed Time 0.323000 in mili-seconds
+Reading Data. Elapsed Time 0.329000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.149000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.017000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.645000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.008960 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.606000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.008192 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.101000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/2/input.raw
+Matrix Size 512 3
+Reading File Dataset/Test/2/output.raw
+Importing data and creating memory on host Elapsed Time 0.379000 in mili-seconds
+Reading Data. Elapsed Time 0.413000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.115000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.017000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 9.274000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.009536 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.066000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.008064 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.020000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.103000 in mili-seconds
+503.565765 Failed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/3/input.raw
+Matrix Size 3 512
+Reading File Dataset/Test/3/output.raw
+Importing data and creating memory on host Elapsed Time 0.385000 in mili-seconds
+Reading Data. Elapsed Time 0.391000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.121000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.015000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.070000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.008320 in mili-seconds
+-------------->Rescan *************** Elapsed Time 9.654000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.012128 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.022000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.127000 in mili-seconds
+497.343750 Failed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/4/input.raw
+Matrix Size 1024 1024
+Reading File Dataset/Test/4/output.raw
+Importing data and creating memory on host Elapsed Time 275.137000 in mili-seconds
+Reading Data. Elapsed Time 275.156000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.365000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 1.064000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 132.843000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.041760 in mili-seconds
+-------------->Rescan *************** Elapsed Time 130.533000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.038912 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 3.270000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.534000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/5/input.raw
+Matrix Size 1024 1
+Reading File Dataset/Test/5/output.raw
+Importing data and creating memory on host Elapsed Time 0.329000 in mili-seconds
+Reading Data. Elapsed Time 0.336000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.241000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.037000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 14.918000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.025000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.005000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.004000 in mili-seconds
+0.000005 Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/6/input.raw
+Matrix Size 1 1024
+Reading File Dataset/Test/6/output.raw
+Importing data and creating memory on host Elapsed Time 0.238000 in mili-seconds
+Reading Data. Elapsed Time 0.244000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.003000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.002000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.009000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.510000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.001000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.000000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/7/input.raw
+Matrix Size 2000 100
+Reading File Dataset/Test/7/output.raw
+Importing data and creating memory on host Elapsed Time 48.899000 in mili-seconds
+Reading Data. Elapsed Time 48.915000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.008000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.004000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.961000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.133000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.001000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.001000 in mili-seconds
+98888.726562 Failed
+Writing File Dataset/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/8/input.raw
+Matrix Size 100 2000
+Reading File Dataset/Test/8/output.raw
+Importing data and creating memory on host Elapsed Time 52.519000 in mili-seconds
+Reading Data. Elapsed Time 52.537000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.008000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.004000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.141000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 1.052000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.001000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.001000 in mili-seconds
+99176.804688 Failed
+Writing File Dataset/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/9/input.raw
+Matrix Size 10000 100
+Reading File Dataset/Test/9/output.raw
+Importing data and creating memory on host Elapsed Time 248.631000 in mili-seconds
+Reading Data. Elapsed Time 248.648000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.010000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.004000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 4.705000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 0.178000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.002000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.001000 in mili-seconds
+494546.312500 Failed
+Writing File Dataset/Test/9/Myoutput.raw
+
+
+ +++++++++++++Test 10
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/10/input.raw
+Matrix Size 100 10000
+Reading File Dataset/Test/10/output.raw
+Importing data and creating memory on host Elapsed Time 414.128000 in mili-seconds
+Reading Data. Elapsed Time 414.146000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.008000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.004000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 0.242000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 9.253000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.003000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.001000 in mili-seconds
+495506.343750 Failed
+Writing File Dataset/Test/10/Myoutput.raw
+
+
+ +++++++++++++Test 11
+Running GPU Reduction Using Simple Algorithm...
+Reading File Dataset/Test/11/input.raw
+Matrix Size 5000 5000
+Reading File Dataset/Test/11/output.raw
+Importing data and creating memory on host Elapsed Time 8578.332000 in mili-seconds
+Reading Data. Elapsed Time 8578.356000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.012000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.004000 in mili-seconds
+Launching kernel
+Perform rscan on the GPU Elapsed Time 6.769000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time*********** 0.010944 in mili-seconds
+-------------->Rescan *************** Elapsed Time 6.944000 in mili-seconds
+-------->Tranposed Coaleced Elapsed Time -II*********** 0.010944 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.002000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.000000 in mili-seconds
+12267816.000000 Failed
+Writing File Dataset/Test/11/Myoutput.raw

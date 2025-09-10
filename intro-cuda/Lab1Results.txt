@@ -1,0 +1,434 @@
+Array Size = 1280
+Device Name: Tesla T4
+Total global mem: 15 GB
+Max threads per block: 1024
+Clock rate: 1.59 GHz
+Computational Capabilities: 7.5
+Maximum constant memory size: 65536
+Maximum shared memory size per block: 49152
+Maximum block dimensions: 1024 x 1024 x 64
+Maximum grid dimensions: 2147483647 x 65535 x 65535
+Warp size: 32
+Number of streaming Multiprocessors: 40
+cudaMalloc Elapse Time Elapsed Time 216.027000 in mili-seconds
+cudaMemcopy H to D Elapse Time Elapsed Time 0.121000 in mili-seconds
+Kernel Elapse Time Elapsed Time 0.034000 in mili-seconds
+cudaMemcopy D to H Elapse Time Elapsed Time 0.083000 in mili-seconds
+Block 0
+SM ID 0 Warp ID 0 Warp time 0.20 us
+Block 1
+SM ID 2 Warp ID 0 Warp time 0.21 us
+Block 2
+SM ID 4 Warp ID 0 Warp time 0.20 us
+Block 3
+SM ID 6 Warp ID 0 Warp time 0.21 us
+Block 4
+SM ID 8 Warp ID 0 Warp time 0.20 us
+Block 5
+SM ID 10 Warp ID 0 Warp time 0.20 us
+Block 6
+SM ID 12 Warp ID 0 Warp time 0.20 us
+Block 7
+SM ID 14 Warp ID 0 Warp time 0.20 us
+Block 8
+SM ID 16 Warp ID 0 Warp time 0.20 us
+Block 9
+SM ID 18 Warp ID 0 Warp time 0.19 us
+Block 10
+SM ID 20 Warp ID 0 Warp time 0.20 us
+Block 11
+SM ID 22 Warp ID 0 Warp time 0.20 us
+Block 12
+SM ID 24 Warp ID 0 Warp time 0.21 us
+Block 13
+SM ID 26 Warp ID 0 Warp time 0.21 us
+Block 14
+SM ID 28 Warp ID 0 Warp time 0.20 us
+Block 15
+SM ID 30 Warp ID 0 Warp time 0.20 us
+Block 16
+SM ID 32 Warp ID 0 Warp time 0.19 us
+Block 17
+SM ID 34 Warp ID 0 Warp time 0.20 us
+Block 18
+SM ID 36 Warp ID 0 Warp time 0.19 us
+Block 19
+SM ID 38 Warp ID 0 Warp time 0.19 us
+Block 20
+SM ID 1 Warp ID 0 Warp time 0.21 us
+Block 21
+SM ID 3 Warp ID 0 Warp time 0.21 us
+Block 22
+SM ID 5 Warp ID 0 Warp time 0.20 us
+Block 23
+SM ID 7 Warp ID 0 Warp time 0.21 us
+Block 24
+SM ID 9 Warp ID 0 Warp time 0.20 us
+Block 25
+SM ID 11 Warp ID 0 Warp time 0.20 us
+Block 26
+SM ID 13 Warp ID 0 Warp time 0.20 us
+Block 27
+SM ID 15 Warp ID 0 Warp time 0.20 us
+Block 28
+SM ID 17 Warp ID 0 Warp time 0.20 us
+Block 29
+SM ID 19 Warp ID 0 Warp time 0.19 us
+Block 30
+SM ID 21 Warp ID 0 Warp time 0.20 us
+Block 31
+SM ID 23 Warp ID 0 Warp time 0.20 us
+Block 32
+SM ID 25 Warp ID 0 Warp time 0.21 us
+Block 33
+SM ID 27 Warp ID 0 Warp time 0.21 us
+Block 34
+SM ID 29 Warp ID 0 Warp time 0.20 us
+Block 35
+SM ID 31 Warp ID 0 Warp time 0.19 us
+Block 36
+SM ID 33 Warp ID 0 Warp time 0.20 us
+Block 37
+SM ID 35 Warp ID 0 Warp time 0.19 us
+Block 38
+SM ID 37 Warp ID 0 Warp time 0.19 us
+Block 39
+SM ID 39 Warp ID 0 Warp time 0.25 us
+
+
+
+Array Size = 1600
+Device Name: Tesla T4
+Total global mem: 15 GB
+Max threads per block: 1024
+Clock rate: 1.59 GHz
+Computational Capabilities: 7.5
+Maximum constant memory size: 65536
+Maximum shared memory size per block: 49152
+Maximum block dimensions: 1024 x 1024 x 64
+Maximum grid dimensions: 2147483647 x 65535 x 65535
+Warp size: 32
+Number of streaming Multiprocessors: 40
+cudaMalloc Elapse Time Elapsed Time 170.536000 in mili-seconds
+cudaMemcopy H to D Elapse Time Elapsed Time 0.082000 in mili-seconds
+Kernel Elapse Time Elapsed Time 0.024000 in mili-seconds
+cudaMemcopy D to H Elapse Time Elapsed Time 0.082000 in mili-seconds
+Block 0
+SM ID 0 Warp ID 0 Warp time 0.22 us
+Block 1
+SM ID 2 Warp ID 0 Warp time 0.22 us
+Block 2
+SM ID 4 Warp ID 0 Warp time 0.22 us
+Block 3
+SM ID 6 Warp ID 0 Warp time 0.22 us
+Block 4
+SM ID 8 Warp ID 0 Warp time 0.22 us
+Block 5
+SM ID 10 Warp ID 0 Warp time 0.21 us
+Block 6
+SM ID 12 Warp ID 0 Warp time 0.21 us
+Block 7
+SM ID 14 Warp ID 0 Warp time 0.22 us
+Block 8
+SM ID 16 Warp ID 0 Warp time 0.21 us
+Block 9
+SM ID 18 Warp ID 0 Warp time 0.21 us
+Block 10
+SM ID 20 Warp ID 0 Warp time 0.21 us
+Block 11
+SM ID 22 Warp ID 0 Warp time 0.20 us
+Block 12
+SM ID 24 Warp ID 0 Warp time 0.21 us
+Block 13
+SM ID 26 Warp ID 0 Warp time 0.21 us
+Block 14
+SM ID 28 Warp ID 0 Warp time 0.20 us
+Block 15
+SM ID 30 Warp ID 0 Warp time 0.20 us
+Block 16
+SM ID 32 Warp ID 0 Warp time 0.20 us
+Block 17
+SM ID 34 Warp ID 0 Warp time 0.20 us
+Block 18
+SM ID 36 Warp ID 0 Warp time 0.19 us
+Block 19
+SM ID 38 Warp ID 0 Warp time 0.19 us
+Block 20
+SM ID 1 Warp ID 0 Warp time 0.22 us
+Block 21
+SM ID 3 Warp ID 0 Warp time 0.22 us
+Block 22
+SM ID 5 Warp ID 0 Warp time 0.22 us
+Block 23
+SM ID 7 Warp ID 0 Warp time 0.22 us
+Block 24
+SM ID 9 Warp ID 0 Warp time 0.21 us
+Block 25
+SM ID 11 Warp ID 0 Warp time 0.21 us
+Block 26
+SM ID 13 Warp ID 0 Warp time 0.20 us
+Block 27
+SM ID 15 Warp ID 0 Warp time 0.21 us
+Block 28
+SM ID 17 Warp ID 0 Warp time 0.21 us
+Block 29
+SM ID 19 Warp ID 0 Warp time 0.20 us
+Block 30
+SM ID 21 Warp ID 0 Warp time 0.20 us
+Block 31
+SM ID 23 Warp ID 0 Warp time 0.20 us
+Block 32
+SM ID 25 Warp ID 0 Warp time 0.21 us
+Block 33
+SM ID 27 Warp ID 0 Warp time 0.21 us
+Block 34
+SM ID 29 Warp ID 0 Warp time 0.20 us
+Block 35
+SM ID 31 Warp ID 0 Warp time 0.19 us
+Block 36
+SM ID 33 Warp ID 0 Warp time 0.19 us
+Block 37
+SM ID 35 Warp ID 0 Warp time 0.19 us
+Block 38
+SM ID 37 Warp ID 0 Warp time 0.19 us
+Block 39
+SM ID 39 Warp ID 0 Warp time 0.19 us
+Block 40
+SM ID 0 Warp ID 1 Warp time 0.22 us
+Block 41
+SM ID 2 Warp ID 1 Warp time 0.22 us
+Block 42
+SM ID 4 Warp ID 1 Warp time 0.22 us
+Block 43
+SM ID 6 Warp ID 1 Warp time 0.22 us
+Block 44
+SM ID 8 Warp ID 1 Warp time 0.22 us
+Block 45
+SM ID 10 Warp ID 1 Warp time 0.21 us
+Block 46
+SM ID 12 Warp ID 1 Warp time 0.21 us
+Block 47
+SM ID 14 Warp ID 1 Warp time 0.21 us
+Block 48
+SM ID 16 Warp ID 1 Warp time 0.21 us
+Block 49
+SM ID 18 Warp ID 1 Warp time 0.26 us
+
+
+
+Array Size = 5120
+Device Name: Tesla T4
+Total global mem: 15 GB
+Max threads per block: 1024
+Clock rate: 1.59 GHz
+Computational Capabilities: 7.5
+Maximum constant memory size: 65536
+Maximum shared memory size per block: 49152
+Maximum block dimensions: 1024 x 1024 x 64
+Maximum grid dimensions: 2147483647 x 65535 x 65535
+Warp size: 32
+Number of streaming Multiprocessors: 40
+cudaMalloc Elapse Time Elapsed Time 174.439000 in mili-seconds
+cudaMemcopy H to D Elapse Time Elapsed Time 0.135000 in mili-seconds
+Kernel Elapse Time Elapsed Time 0.023000 in mili-seconds
+cudaMemcopy D to H Elapse Time Elapsed Time 0.149000 in mili-seconds
+Block 0
+SM ID 0 Warp ID 0 Warp time 0.29 us
+SM ID 0 Warp ID 1 Warp time 0.29 us
+SM ID 0 Warp ID 2 Warp time 0.29 us
+SM ID 0 Warp ID 3 Warp time 0.28 us
+Block 1
+SM ID 2 Warp ID 0 Warp time 0.28 us
+SM ID 2 Warp ID 1 Warp time 0.28 us
+SM ID 2 Warp ID 2 Warp time 0.28 us
+SM ID 2 Warp ID 3 Warp time 0.28 us
+Block 2
+SM ID 4 Warp ID 0 Warp time 0.29 us
+SM ID 4 Warp ID 1 Warp time 0.29 us
+SM ID 4 Warp ID 2 Warp time 0.29 us
+SM ID 4 Warp ID 3 Warp time 0.29 us
+Block 3
+SM ID 6 Warp ID 0 Warp time 0.29 us
+SM ID 6 Warp ID 1 Warp time 0.29 us
+SM ID 6 Warp ID 2 Warp time 0.29 us
+SM ID 6 Warp ID 3 Warp time 0.29 us
+Block 4
+SM ID 8 Warp ID 0 Warp time 0.28 us
+SM ID 8 Warp ID 1 Warp time 0.28 us
+SM ID 8 Warp ID 2 Warp time 0.28 us
+SM ID 8 Warp ID 3 Warp time 0.28 us
+Block 5
+SM ID 10 Warp ID 0 Warp time 0.27 us
+SM ID 10 Warp ID 1 Warp time 0.27 us
+SM ID 10 Warp ID 2 Warp time 0.26 us
+SM ID 10 Warp ID 3 Warp time 0.26 us
+Block 6
+SM ID 12 Warp ID 0 Warp time 0.27 us
+SM ID 12 Warp ID 1 Warp time 0.27 us
+SM ID 12 Warp ID 2 Warp time 0.27 us
+SM ID 12 Warp ID 3 Warp time 0.26 us
+Block 7
+SM ID 14 Warp ID 0 Warp time 0.26 us
+SM ID 14 Warp ID 1 Warp time 0.26 us
+SM ID 14 Warp ID 2 Warp time 0.26 us
+SM ID 14 Warp ID 3 Warp time 0.25 us
+Block 8
+SM ID 16 Warp ID 0 Warp time 0.27 us
+SM ID 16 Warp ID 1 Warp time 0.27 us
+SM ID 16 Warp ID 2 Warp time 0.27 us
+SM ID 16 Warp ID 3 Warp time 0.26 us
+Block 9
+SM ID 18 Warp ID 0 Warp time 0.27 us
+SM ID 18 Warp ID 1 Warp time 0.27 us
+SM ID 18 Warp ID 2 Warp time 0.26 us
+SM ID 18 Warp ID 3 Warp time 0.26 us
+Block 10
+SM ID 20 Warp ID 0 Warp time 0.27 us
+SM ID 20 Warp ID 1 Warp time 0.27 us
+SM ID 20 Warp ID 2 Warp time 0.27 us
+SM ID 20 Warp ID 3 Warp time 0.26 us
+Block 11
+SM ID 22 Warp ID 0 Warp time 0.27 us
+SM ID 22 Warp ID 1 Warp time 0.27 us
+SM ID 22 Warp ID 2 Warp time 0.26 us
+SM ID 22 Warp ID 3 Warp time 0.25 us
+Block 12
+SM ID 24 Warp ID 0 Warp time 0.26 us
+SM ID 24 Warp ID 1 Warp time 0.26 us
+SM ID 24 Warp ID 2 Warp time 0.26 us
+SM ID 24 Warp ID 3 Warp time 0.26 us
+Block 13
+SM ID 26 Warp ID 0 Warp time 0.26 us
+SM ID 26 Warp ID 1 Warp time 0.26 us
+SM ID 26 Warp ID 2 Warp time 0.26 us
+SM ID 26 Warp ID 3 Warp time 0.26 us
+Block 14
+SM ID 28 Warp ID 0 Warp time 0.25 us
+SM ID 28 Warp ID 1 Warp time 0.25 us
+SM ID 28 Warp ID 2 Warp time 0.25 us
+SM ID 28 Warp ID 3 Warp time 0.24 us
+Block 15
+SM ID 30 Warp ID 0 Warp time 0.25 us
+SM ID 30 Warp ID 1 Warp time 0.25 us
+SM ID 30 Warp ID 2 Warp time 0.25 us
+SM ID 30 Warp ID 3 Warp time 0.24 us
+Block 16
+SM ID 32 Warp ID 0 Warp time 0.26 us
+SM ID 32 Warp ID 1 Warp time 0.26 us
+SM ID 32 Warp ID 2 Warp time 0.26 us
+SM ID 32 Warp ID 3 Warp time 0.26 us
+Block 17
+SM ID 34 Warp ID 0 Warp time 0.25 us
+SM ID 34 Warp ID 1 Warp time 0.26 us
+SM ID 34 Warp ID 2 Warp time 0.26 us
+SM ID 34 Warp ID 3 Warp time 0.25 us
+Block 18
+SM ID 36 Warp ID 0 Warp time 0.25 us
+SM ID 36 Warp ID 1 Warp time 0.25 us
+SM ID 36 Warp ID 2 Warp time 0.25 us
+SM ID 36 Warp ID 3 Warp time 0.25 us
+Block 19
+SM ID 38 Warp ID 0 Warp time 0.26 us
+SM ID 38 Warp ID 1 Warp time 0.26 us
+SM ID 38 Warp ID 2 Warp time 0.25 us
+SM ID 38 Warp ID 3 Warp time 0.25 us
+Block 20
+SM ID 1 Warp ID 0 Warp time 0.28 us
+SM ID 1 Warp ID 1 Warp time 0.28 us
+SM ID 1 Warp ID 2 Warp time 0.28 us
+SM ID 1 Warp ID 3 Warp time 0.28 us
+Block 21
+SM ID 3 Warp ID 0 Warp time 0.28 us
+SM ID 3 Warp ID 1 Warp time 0.28 us
+SM ID 3 Warp ID 2 Warp time 0.28 us
+SM ID 3 Warp ID 3 Warp time 0.28 us
+Block 22
+SM ID 5 Warp ID 0 Warp time 0.28 us
+SM ID 5 Warp ID 1 Warp time 0.29 us
+SM ID 5 Warp ID 2 Warp time 0.29 us
+SM ID 5 Warp ID 3 Warp time 0.28 us
+Block 23
+SM ID 7 Warp ID 0 Warp time 0.29 us
+SM ID 7 Warp ID 1 Warp time 0.29 us
+SM ID 7 Warp ID 2 Warp time 0.29 us
+SM ID 7 Warp ID 3 Warp time 0.29 us
+Block 24
+SM ID 9 Warp ID 0 Warp time 0.29 us
+SM ID 9 Warp ID 1 Warp time 0.29 us
+SM ID 9 Warp ID 2 Warp time 0.29 us
+SM ID 9 Warp ID 3 Warp time 0.28 us
+Block 25
+SM ID 11 Warp ID 0 Warp time 0.26 us
+SM ID 11 Warp ID 1 Warp time 0.26 us
+SM ID 11 Warp ID 2 Warp time 0.26 us
+SM ID 11 Warp ID 3 Warp time 0.26 us
+Block 26
+SM ID 13 Warp ID 0 Warp time 0.27 us
+SM ID 13 Warp ID 1 Warp time 0.26 us
+SM ID 13 Warp ID 2 Warp time 0.26 us
+SM ID 13 Warp ID 3 Warp time 0.26 us
+Block 27
+SM ID 15 Warp ID 0 Warp time 0.27 us
+SM ID 15 Warp ID 1 Warp time 0.26 us
+SM ID 15 Warp ID 2 Warp time 0.26 us
+SM ID 15 Warp ID 3 Warp time 0.26 us
+Block 28
+SM ID 17 Warp ID 0 Warp time 0.27 us
+SM ID 17 Warp ID 1 Warp time 0.27 us
+SM ID 17 Warp ID 2 Warp time 0.27 us
+SM ID 17 Warp ID 3 Warp time 0.26 us
+Block 29
+SM ID 19 Warp ID 0 Warp time 0.25 us
+SM ID 19 Warp ID 1 Warp time 0.25 us
+SM ID 19 Warp ID 2 Warp time 0.25 us
+SM ID 19 Warp ID 3 Warp time 0.25 us
+Block 30
+SM ID 21 Warp ID 0 Warp time 0.27 us
+SM ID 21 Warp ID 1 Warp time 0.27 us
+SM ID 21 Warp ID 2 Warp time 0.26 us
+SM ID 21 Warp ID 3 Warp time 0.26 us
+Block 31
+SM ID 23 Warp ID 0 Warp time 0.27 us
+SM ID 23 Warp ID 1 Warp time 0.27 us
+SM ID 23 Warp ID 2 Warp time 0.27 us
+SM ID 23 Warp ID 3 Warp time 0.26 us
+Block 32
+SM ID 25 Warp ID 0 Warp time 0.27 us
+SM ID 25 Warp ID 1 Warp time 0.27 us
+SM ID 25 Warp ID 2 Warp time 0.27 us
+SM ID 25 Warp ID 3 Warp time 0.26 us
+Block 33
+SM ID 27 Warp ID 0 Warp time 0.26 us
+SM ID 27 Warp ID 1 Warp time 0.26 us
+SM ID 27 Warp ID 2 Warp time 0.26 us
+SM ID 27 Warp ID 3 Warp time 0.26 us
+Block 34
+SM ID 29 Warp ID 0 Warp time 0.26 us
+SM ID 29 Warp ID 1 Warp time 0.26 us
+SM ID 29 Warp ID 2 Warp time 0.26 us
+SM ID 29 Warp ID 3 Warp time 0.26 us
+Block 35
+SM ID 31 Warp ID 0 Warp time 0.25 us
+SM ID 31 Warp ID 1 Warp time 0.25 us
+SM ID 31 Warp ID 2 Warp time 0.25 us
+SM ID 31 Warp ID 3 Warp time 0.25 us
+Block 36
+SM ID 33 Warp ID 0 Warp time 0.25 us
+SM ID 33 Warp ID 1 Warp time 0.25 us
+SM ID 33 Warp ID 2 Warp time 0.25 us
+SM ID 33 Warp ID 3 Warp time 0.25 us
+Block 37
+SM ID 35 Warp ID 0 Warp time 0.24 us
+SM ID 35 Warp ID 1 Warp time 0.25 us
+SM ID 35 Warp ID 2 Warp time 0.25 us
+SM ID 35 Warp ID 3 Warp time 0.25 us
+Block 38
+SM ID 37 Warp ID 0 Warp time 0.25 us
+SM ID 37 Warp ID 1 Warp time 0.26 us
+SM ID 37 Warp ID 2 Warp time 0.26 us
+SM ID 37 Warp ID 3 Warp time 0.25 us
+Block 39
+SM ID 39 Warp ID 0 Warp time 0.24 us
+SM ID 39 Warp ID 1 Warp time 0.24 us
+SM ID 39 Warp ID 2 Warp time 0.24 us
+SM ID 39 Warp ID 3 Warp time 0.28 us

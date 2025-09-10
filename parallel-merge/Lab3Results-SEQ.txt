@@ -1,0 +1,207 @@
+
+
+ +++++++++++++Test 0
+Reading File Dataset/Test/0/output.raw
+Reading File Dataset/Test/0/input0.raw
+Reading File Dataset/Test/0/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.058000 in mili-seconds
+The input length is 16
+Allocating GPU memory Elapsed Time 449.812000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.049000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.085600 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.037000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.148000 in mili-seconds
+Passed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Reading File Dataset/Test/1/output.raw
+Reading File Dataset/Test/1/input0.raw
+Reading File Dataset/Test/1/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.108000 in mili-seconds
+The input length is 64
+Allocating GPU memory Elapsed Time 0.166000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.029000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.314432 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.028000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.131000 in mili-seconds
+Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Reading File Dataset/Test/2/output.raw
+Reading File Dataset/Test/2/input0.raw
+Reading File Dataset/Test/2/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.117000 in mili-seconds
+The input length is 93
+Allocating GPU memory Elapsed Time 0.160000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.029000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.214592 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.025000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.129000 in mili-seconds
+Passed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Reading File Dataset/Test/3/output.raw
+Reading File Dataset/Test/3/input0.raw
+Reading File Dataset/Test/3/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.141000 in mili-seconds
+The input length is 112
+Allocating GPU memory Elapsed Time 0.170000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.029000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.251360 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.026000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.139000 in mili-seconds
+Passed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Reading File Dataset/Test/4/output.raw
+Reading File Dataset/Test/4/input0.raw
+Reading File Dataset/Test/4/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.844000 in mili-seconds
+The input length is 1120
+Allocating GPU memory Elapsed Time 0.197000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.029000 in mili-seconds
+-------->Kernel Elapsed Time*********** 2.089184 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.040000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.130000 in mili-seconds
+Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Reading File Dataset/Test/5/output.raw
+Reading File Dataset/Test/5/input0.raw
+Reading File Dataset/Test/5/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 7.892000 in mili-seconds
+The input length is 9921
+Allocating GPU memory Elapsed Time 0.174000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.063000 in mili-seconds
+-------->Kernel Elapsed Time*********** 18.291679 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.084000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.129000 in mili-seconds
+Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Reading File Dataset/Test/6/output.raw
+Reading File Dataset/Test/6/input0.raw
+Reading File Dataset/Test/6/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 1.003000 in mili-seconds
+The input length is 1233
+Allocating GPU memory Elapsed Time 0.126000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.036000 in mili-seconds
+-------->Kernel Elapsed Time*********** 3.233344 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.033000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.156000 in mili-seconds
+Passed
+Writing File Dataset/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Reading File Dataset/Test/7/output.raw
+Reading File Dataset/Test/7/input0.raw
+Reading File Dataset/Test/7/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 0.794000 in mili-seconds
+The input length is 1033
+Allocating GPU memory Elapsed Time 0.170000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.033000 in mili-seconds
+-------->Kernel Elapsed Time*********** 1.952832 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.052000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.130000 in mili-seconds
+Passed
+Writing File Dataset/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Reading File Dataset/Test/8/output.raw
+Reading File Dataset/Test/8/input0.raw
+Reading File Dataset/Test/8/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 3.248000 in mili-seconds
+The input length is 4098
+Allocating GPU memory Elapsed Time 0.181000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.043000 in mili-seconds
+-------->Kernel Elapsed Time*********** 7.623296 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.037000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.127000 in mili-seconds
+Passed
+Writing File Dataset/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Reading File Dataset/Test/9/output.raw
+Reading File Dataset/Test/9/input0.raw
+Reading File Dataset/Test/9/input1.raw
+Compute using SEQ algorithm
+Importing data and creating memory on host Elapsed Time 3.087000 in mili-seconds
+The input length is 4018
+Allocating GPU memory Elapsed Time 0.187000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.045000 in mili-seconds
+-------->Kernel Elapsed Time*********** 7.366720 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.036000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.102000 in mili-seconds
+Passed
+Writing File Dataset/Test/9/Myoutput.raw
+Generating '/tmp/nsys-report-a3da.qdstrm'
+[1/6] [========================100%] lab3-test-seq.nsys-rep
+[2/6] [========================100%] lab3-test-seq.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)            Name         
+ --------  ---------------  ---------  -----------  -----------  --------  -----------  ------------  ----------------------
+     74.4      128,988,547         30  4,299,618.2      8,362.0     4,818  127,383,839  23,247,011.9  cudaMalloc            
+     23.7       41,114,180         10  4,111,418.0  1,992,911.5    48,794   18,251,838   5,713,656.0  cudaDeviceSynchronize 
+      0.8        1,381,837         30     46,061.2     12,100.0     5,015      155,361      51,917.3  cudaFree              
+      0.8        1,355,302         30     45,176.7     24,588.5     7,977      588,848     104,070.0  cudaMemcpy            
+      0.1          184,910         10     18,491.0     17,340.5    16,646       29,394       3,854.8  cudaLaunchKernel      
+      0.1          163,462         20      8,173.1      7,381.0     3,178       19,209       4,620.1  cudaEventRecord       
+      0.0           54,539         10      5,453.9      5,385.0     4,967        6,079         344.7  cudaEventSynchronize  
+      0.0           51,740         20      2,587.0      2,283.0     1,056        9,330       1,952.4  cudaEventCreate       
+      0.0           32,497         20      1,624.9      1,616.0       636        3,874         857.2  cudaEventDestroy      
+      0.0            1,515          1      1,515.0      1,515.0     1,515        1,515           0.0  cuModuleGetLoadingMode
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)                       Name                     
+ --------  ---------------  ---------  -----------  -----------  --------  ----------  -----------  ----------------------------------------------
+    100.0       39,943,582         10  3,994,358.2  1,985,168.5    46,911  18,234,185  5,745,321.0  mergeSEQ(int *, const int *, const int *, int)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)      Operation     
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------
+     56.7           37,727     20   1,886.4   1,136.0       672     5,760      1,577.0  [CUDA memcpy HtoD]
+     43.3           28,799     10   2,879.9   2,112.0     1,664     7,488      1,823.0  [CUDA memcpy DtoH]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)      Operation     
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------
+      0.174     10     0.017     0.009     0.000     0.079        0.025  [CUDA memcpy DtoH]
+      0.174     20     0.009     0.004     0.000     0.040        0.012  [CUDA memcpy HtoD]
+
+Generated:
+    /content/lab3-test-seq.nsys-rep
+    /content/lab3-test-seq.sqlite
+Dataset			lab3-test-seq.sqlite
+lab3-new.cu		nsight-systems-2023.2.3_2023.2.3.1001-1_amd64.deb
+lab3-new.exe		nsight-systems-2023.2.3_2023.2.3.1001-1_amd64.deb.1
+lab3-test-bin.nsys-rep	sample_data
+lab3-test-bin.sqlite	src
+lab3-test-seq.nsys-rep

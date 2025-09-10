@@ -1,0 +1,140 @@
+
+
+ +++++++++++++Test 0
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/0/output.raw
+Reading File Dataset/Test/0/input0.raw
+Reading File Dataset/Test/0/input1.raw
+Reading Data. Elapsed Time 0.425000 in mili-seconds
+The dimensions of A are is 16 x 16 
+The dimensions of B are is 16 x 16 
+The dimensions of C are is 16 x 16 
+------------->Computation Time********* Elapsed Time 0.031000 in mili-seconds
+0.000001 Passed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/1/output.raw
+Reading File Dataset/Test/1/input0.raw
+Reading File Dataset/Test/1/input1.raw
+Reading Data. Elapsed Time 4.335000 in mili-seconds
+The dimensions of A are is 64 x 64 
+The dimensions of B are is 64 x 64 
+The dimensions of C are is 64 x 64 
+------------->Computation Time********* Elapsed Time 2.111000 in mili-seconds
+0.000005 Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/2/output.raw
+Reading File Dataset/Test/2/input0.raw
+Reading File Dataset/Test/2/input1.raw
+Reading Data. Elapsed Time 4.106000 in mili-seconds
+The dimensions of A are is 64 x 128 
+The dimensions of B are is 128 x 64 
+The dimensions of C are is 64 x 64 
+------------->Computation Time********* Elapsed Time 2.349000 in mili-seconds
+0.000013 Passed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/3/output.raw
+Reading File Dataset/Test/3/input0.raw
+Reading File Dataset/Test/3/input1.raw
+Reading Data. Elapsed Time 1.641000 in mili-seconds
+The dimensions of A are is 112 x 48 
+The dimensions of B are is 48 x 16 
+The dimensions of C are is 112 x 16 
+------------->Computation Time********* Elapsed Time 0.386000 in mili-seconds
+0.000003 Passed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/4/output.raw
+Reading File Dataset/Test/4/input0.raw
+Reading File Dataset/Test/4/input1.raw
+Reading Data. Elapsed Time 4.211000 in mili-seconds
+The dimensions of A are is 84 x 84 
+The dimensions of B are is 84 x 84 
+The dimensions of C are is 84 x 84 
+------------->Computation Time********* Elapsed Time 2.563000 in mili-seconds
+0.000007 Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/5/output.raw
+Reading File Dataset/Test/5/input0.raw
+Reading File Dataset/Test/5/input1.raw
+Reading Data. Elapsed Time 6.190000 in mili-seconds
+The dimensions of A are is 80 x 99 
+The dimensions of B are is 99 x 128 
+The dimensions of C are is 80 x 128 
+------------->Computation Time********* Elapsed Time 4.940000 in mili-seconds
+0.000009 Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/6/output.raw
+Reading File Dataset/Test/6/input0.raw
+Reading File Dataset/Test/6/input1.raw
+Reading Data. Elapsed Time 2.317000 in mili-seconds
+The dimensions of A are is 67 x 53 
+The dimensions of B are is 53 x 64 
+The dimensions of C are is 67 x 64 
+------------->Computation Time********* Elapsed Time 0.969000 in mili-seconds
+0.000004 Passed
+Writing File Dataset/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/7/output.raw
+Reading File Dataset/Test/7/input0.raw
+Reading File Dataset/Test/7/input1.raw
+Reading Data. Elapsed Time 3.191000 in mili-seconds
+The dimensions of A are is 29 x 117 
+The dimensions of B are is 117 x 85 
+The dimensions of C are is 29 x 85 
+------------->Computation Time********* Elapsed Time 1.308000 in mili-seconds
+0.000012 Passed
+Writing File Dataset/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/8/output.raw
+Reading File Dataset/Test/8/input0.raw
+Reading File Dataset/Test/8/input1.raw
+Reading Data. Elapsed Time 11.274000 in mili-seconds
+The dimensions of A are is 191 x 19 
+The dimensions of B are is 19 x 241 
+The dimensions of C are is 191 x 241 
+------------->Computation Time********* Elapsed Time 4.257000 in mili-seconds
+0.000001 Passed
+Writing File Dataset/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Running CPU Matrix Multiplicaion V1.2...
+Reading File Dataset/Test/9/output.raw
+Reading File Dataset/Test/9/input0.raw
+Reading File Dataset/Test/9/input1.raw
+Reading Data. Elapsed Time 648.437000 in mili-seconds
+The dimensions of A are is 1024 x 1024 
+The dimensions of B are is 1024 x 1024 
+The dimensions of C are is 1024 x 1024 
+------------->Computation Time********* Elapsed Time 11061.400000 in mili-seconds
+0.000301 Passed
+Writing File Dataset/Test/9/Myoutput.raw

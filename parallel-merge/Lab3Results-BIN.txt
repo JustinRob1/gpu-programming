@@ -1,0 +1,207 @@
+
+
+ +++++++++++++Test 0
+Reading File Dataset/Test/0/output.raw
+Reading File Dataset/Test/0/input0.raw
+Reading File Dataset/Test/0/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.054000 in mili-seconds
+The input length is 16
+Allocating GPU memory Elapsed Time 408.396000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.044000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.080576 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.023000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.114000 in mili-seconds
+Passed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Reading File Dataset/Test/1/output.raw
+Reading File Dataset/Test/1/input0.raw
+Reading File Dataset/Test/1/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.087000 in mili-seconds
+The input length is 64
+Allocating GPU memory Elapsed Time 0.129000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.027000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.078688 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.104000 in mili-seconds
+Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Reading File Dataset/Test/2/output.raw
+Reading File Dataset/Test/2/input0.raw
+Reading File Dataset/Test/2/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.106000 in mili-seconds
+The input length is 93
+Allocating GPU memory Elapsed Time 0.134000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.042000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.078784 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.099000 in mili-seconds
+Passed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Reading File Dataset/Test/3/output.raw
+Reading File Dataset/Test/3/input0.raw
+Reading File Dataset/Test/3/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.142000 in mili-seconds
+The input length is 112
+Allocating GPU memory Elapsed Time 0.130000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.025000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.089248 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.108000 in mili-seconds
+Passed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Reading File Dataset/Test/4/output.raw
+Reading File Dataset/Test/4/input0.raw
+Reading File Dataset/Test/4/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.605000 in mili-seconds
+The input length is 1120
+Allocating GPU memory Elapsed Time 0.136000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.028000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.105184 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.034000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.096000 in mili-seconds
+Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Reading File Dataset/Test/5/output.raw
+Reading File Dataset/Test/5/input0.raw
+Reading File Dataset/Test/5/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 5.142000 in mili-seconds
+The input length is 9921
+Allocating GPU memory Elapsed Time 0.140000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.056000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.124576 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.084000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.121000 in mili-seconds
+Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Reading File Dataset/Test/6/output.raw
+Reading File Dataset/Test/6/input0.raw
+Reading File Dataset/Test/6/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.605000 in mili-seconds
+The input length is 1233
+Allocating GPU memory Elapsed Time 0.150000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.033000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.116224 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.024000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.097000 in mili-seconds
+Passed
+Writing File Dataset/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Reading File Dataset/Test/7/output.raw
+Reading File Dataset/Test/7/input0.raw
+Reading File Dataset/Test/7/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 0.447000 in mili-seconds
+The input length is 1033
+Allocating GPU memory Elapsed Time 0.129000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.028000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.103808 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.028000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.098000 in mili-seconds
+Passed
+Writing File Dataset/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Reading File Dataset/Test/8/output.raw
+Reading File Dataset/Test/8/input0.raw
+Reading File Dataset/Test/8/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 2.337000 in mili-seconds
+The input length is 4098
+Allocating GPU memory Elapsed Time 0.131000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.040000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.123072 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.029000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.098000 in mili-seconds
+Passed
+Writing File Dataset/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Reading File Dataset/Test/9/output.raw
+Reading File Dataset/Test/9/input0.raw
+Reading File Dataset/Test/9/input1.raw
+Compute using BIN algorithm
+Importing data and creating memory on host Elapsed Time 1.582000 in mili-seconds
+The input length is 4018
+Allocating GPU memory Elapsed Time 0.127000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.037000 in mili-seconds
+-------->Kernel Elapsed Time*********** 0.110720 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.028000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.095000 in mili-seconds
+Passed
+Writing File Dataset/Test/9/Myoutput.raw
+Generating '/tmp/nsys-report-c464.qdstrm'
+[1/6] [========================100%] lab3-test-bin.nsys-rep
+[2/6] [========================100%] lab3-test-bin.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)    Med (ns)  Min (ns)   Max (ns)   StdDev (ns)            Name         
+ --------  ---------------  ---------  -----------  --------  --------  ----------  ------------  ----------------------
+     96.9       86,889,031         30  2,896,301.0   5,053.0     3,081  85,723,792  15,643,707.5  cudaMalloc            
+      1.1        1,008,037         30     33,601.2   8,085.5     4,316     104,830      39,375.3  cudaFree              
+      0.9          770,536         10     77,053.6  84,245.0    46,401     103,936      20,297.6  cudaDeviceSynchronize 
+      0.7          633,632         30     21,121.1  19,673.5     7,285      82,122      13,865.6  cudaMemcpy            
+      0.2          190,070         10     19,007.0  15,584.0    14,980      27,785       5,570.3  cudaLaunchKernel      
+      0.1           62,089         20      3,104.5   3,499.0     1,862       5,222         974.2  cudaEventRecord       
+      0.1           60,948         10      6,094.8   6,095.5     5,952       6,211          86.8  cudaEventSynchronize  
+      0.1           44,874         20      2,243.7   2,079.0       855       6,977       1,469.0  cudaEventCreate       
+      0.0           21,886         20      1,094.3   1,061.5       703       1,583         302.6  cudaEventDestroy      
+      0.0            1,636          1      1,636.0   1,636.0     1,636       1,636           0.0  cuModuleGetLoadingMode
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                       Name                     
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------
+    100.0          734,287         10  73,428.7  81,342.0    44,446   101,438     19,319.1  mergeBIN(int *, const int *, const int *, int)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)      Operation     
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------
+     57.0           38,016     20   1,900.8   1,152.0       704     5,824      1,554.2  [CUDA memcpy HtoD]
+     43.0           28,703     10   2,870.3   2,095.5     1,664     7,488      1,824.8  [CUDA memcpy DtoH]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)      Operation     
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------
+      0.174     10     0.017     0.009     0.000     0.079        0.025  [CUDA memcpy DtoH]
+      0.174     20     0.009     0.004     0.000     0.040        0.012  [CUDA memcpy HtoD]
+
+Generated:
+    /content/lab3-test-bin.nsys-rep
+    /content/lab3-test-bin.sqlite
+Dataset			lab3-test-seq.sqlite
+lab3-new.cu		nsight-systems-2023.2.3_2023.2.3.1001-1_amd64.deb
+lab3-new.exe		nsight-systems-2023.2.3_2023.2.3.1001-1_amd64.deb.1
+lab3-test-bin.nsys-rep	sample_data
+lab3-test-bin.sqlite	src
+lab3-test-seq.nsys-rep

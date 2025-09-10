@@ -1,0 +1,202 @@
+
+
+ +++++++++++++Test 0
+Reading File Dataset/VectorAdd/Test/0/output.raw
+Reading File Dataset/VectorAdd/Test/0/input0.raw
+Reading File Dataset/VectorAdd/Test/0/input1.raw
+Importing data and creating memory on host Elapsed Time 0.085000 in mili-seconds
+The input length is 16
+*************CPU Execution time Elapsed Time 0.000000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.184000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.039000 in mili-seconds
+*************Kernel Calculation Time 0.032352 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.039000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.123000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Reading File Dataset/VectorAdd/Test/1/output.raw
+Reading File Dataset/VectorAdd/Test/1/input0.raw
+Reading File Dataset/VectorAdd/Test/1/input1.raw
+Importing data and creating memory on host Elapsed Time 0.121000 in mili-seconds
+The input length is 64
+*************CPU Execution time Elapsed Time 0.000000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.131000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.072000 in mili-seconds
+*************Kernel Calculation Time 0.024352 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.022000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.106000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Reading File Dataset/VectorAdd/Test/2/output.raw
+Reading File Dataset/VectorAdd/Test/2/input0.raw
+Reading File Dataset/VectorAdd/Test/2/input1.raw
+Importing data and creating memory on host Elapsed Time 0.170000 in mili-seconds
+The input length is 93
+*************CPU Execution time Elapsed Time 0.001000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.146000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.027000 in mili-seconds
+*************Kernel Calculation Time 0.030432 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.084000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Reading File Dataset/VectorAdd/Test/3/output.raw
+Reading File Dataset/VectorAdd/Test/3/input0.raw
+Reading File Dataset/VectorAdd/Test/3/input1.raw
+Importing data and creating memory on host Elapsed Time 0.175000 in mili-seconds
+The input length is 112
+*************CPU Execution time Elapsed Time 0.001000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.128000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.026000 in mili-seconds
+*************Kernel Calculation Time 0.022624 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.021000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.105000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Reading File Dataset/VectorAdd/Test/4/output.raw
+Reading File Dataset/VectorAdd/Test/4/input0.raw
+Reading File Dataset/VectorAdd/Test/4/input1.raw
+Importing data and creating memory on host Elapsed Time 0.802000 in mili-seconds
+The input length is 1120
+*************CPU Execution time Elapsed Time 0.003000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.130000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.030000 in mili-seconds
+*************Kernel Calculation Time 0.021952 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.024000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.099000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Reading File Dataset/VectorAdd/Test/5/output.raw
+Reading File Dataset/VectorAdd/Test/5/input0.raw
+Reading File Dataset/VectorAdd/Test/5/input1.raw
+Importing data and creating memory on host Elapsed Time 5.989000 in mili-seconds
+The input length is 9921
+*************CPU Execution time Elapsed Time 0.039000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.134000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.063000 in mili-seconds
+*************Kernel Calculation Time 0.022368 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.032000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.106000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Reading File Dataset/VectorAdd/Test/6/output.raw
+Reading File Dataset/VectorAdd/Test/6/input0.raw
+Reading File Dataset/VectorAdd/Test/6/input1.raw
+Importing data and creating memory on host Elapsed Time 0.836000 in mili-seconds
+The input length is 1233
+*************CPU Execution time Elapsed Time 0.007000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.121000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.032000 in mili-seconds
+*************Kernel Calculation Time 0.022976 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.024000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.104000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Reading File Dataset/VectorAdd/Test/7/output.raw
+Reading File Dataset/VectorAdd/Test/7/input0.raw
+Reading File Dataset/VectorAdd/Test/7/input1.raw
+Importing data and creating memory on host Elapsed Time 0.745000 in mili-seconds
+The input length is 1033
+*************CPU Execution time Elapsed Time 0.005000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.147000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.030000 in mili-seconds
+*************Kernel Calculation Time 0.023168 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.024000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.100000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Reading File Dataset/VectorAdd/Test/8/output.raw
+Reading File Dataset/VectorAdd/Test/8/input0.raw
+Reading File Dataset/VectorAdd/Test/8/input1.raw
+Importing data and creating memory on host Elapsed Time 2.516000 in mili-seconds
+The input length is 4098
+*************CPU Execution time Elapsed Time 0.019000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.129000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.039000 in mili-seconds
+*************Kernel Calculation Time 0.022592 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.025000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.095000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Reading File Dataset/VectorAdd/Test/9/output.raw
+Reading File Dataset/VectorAdd/Test/9/input0.raw
+Reading File Dataset/VectorAdd/Test/9/input1.raw
+Importing data and creating memory on host Elapsed Time 2.446000 in mili-seconds
+The input length is 4018
+*************CPU Execution time Elapsed Time 0.020000 in mili-seconds
+Allocating GPU memory Elapsed Time 0.129000 in mili-seconds
+Copying input memory to the GPU Elapsed Time 0.038000 in mili-seconds
+*************Kernel Calculation Time 0.022176 in mili-seconds
+Copying output memory to the CPU Elapsed Time 0.025000 in mili-seconds
+Freeing GPU Memory Elapsed Time 0.096000 in mili-seconds
+Passed
+Writing File Dataset/VectorAdd/Test/9/Myoutput.raw
+Generating '/tmp/nsys-report-80ba.qdstrm'
+[1/6] [========================100%] lab2_test.nsys-rep
+[2/6] [========================100%] lab2_test.sqlite
+[3/6] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)    Min (ns)   Max (ns)   StdDev (ns)            Name         
+ --------  ---------------  ---------  ------------  ------------  --------  ----------  ------------  ----------------------
+     95.3       69,300,219          2  34,650,109.5  34,650,109.5     1,933  69,298,286  48,999,921.1  cudaEventCreate       
+      1.9        1,360,731         30      45,357.7       5,324.5     2,880     157,659      59,209.5  cudaMalloc            
+      1.5        1,054,107         30      35,136.9       8,918.0     4,284     117,101      40,519.8  cudaFree              
+      0.9          633,462         30      21,115.4      19,991.5     7,533      74,974      12,478.1  cudaMemcpy            
+      0.2          166,492         10      16,649.2      15,121.0    14,358      24,226       3,593.4  cudaLaunchKernel      
+      0.1           84,715         10       8,471.5       8,549.5     7,685       9,143         442.8  cudaEventSynchronize  
+      0.1           82,916         20       4,145.8       4,037.0     3,125       6,517         846.6  cudaEventRecord       
+      0.0            3,101          1       3,101.0       3,101.0     3,101       3,101           0.0  cuModuleGetLoadingMode
+
+[4/6] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                   Name                 
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  --------------------------------------
+    100.0           63,519         10   6,351.9   6,320.0     5,856     6,784        323.8  vecAdd(float *, float *, float *, int)
+
+[5/6] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)      Operation     
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------
+     63.4           38,973     20   1,948.7   1,152.0       672     6,208      1,700.2  [CUDA memcpy HtoD]
+     36.6           22,495     10   2,249.5   1,904.0     1,632     4,448        861.6  [CUDA memcpy DtoH]
+
+[6/6] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)      Operation     
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------
+      0.174     20     0.009     0.004     0.000     0.040        0.012  [CUDA memcpy HtoD]
+      0.087     10     0.009     0.004     0.000     0.040        0.013  [CUDA memcpy DtoH]
+
+Generated:
+    /content/lab2_test.nsys-rep
+    /content/lab2_test.sqlite
+Dataset       lab2_test.nsys-rep				 sample_data
+lab2-new.cu   lab2_test.sqlite					 src
+lab2-new.exe  nsight-systems-2023.2.3_2023.2.3.1001-1_amd64.deb

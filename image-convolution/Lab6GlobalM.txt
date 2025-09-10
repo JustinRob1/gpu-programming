@@ -1,0 +1,189 @@
+
+
+ +++++++++++++Test 0
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/0/output.ppm
+Reading Dataset/Test/0/input0.ppm
+Input Image Width 64 Height 64 Channels 3
+RInput Image Width 64 Height 64 Channels 3
+Reading File Dataset/Test/0/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.175000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.199000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.141000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.044000 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.033000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.135000 in mili-seconds
+0.015381 Passed
+Saving Convoluted image Dataset/Test/0/Myoutput.ppm 64 64
+
+
+ +++++++++++++Test 1
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/1/output.ppm
+Reading Dataset/Test/1/input0.ppm
+Input Image Width 64 Height 128 Channels 3
+RInput Image Width 64 Height 128 Channels 3
+Reading File Dataset/Test/1/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.115000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.183000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.091000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.023680 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.042000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.095000 in mili-seconds
+0.008843 Passed
+Saving Convoluted image Dataset/Test/1/Myoutput.ppm 64 128
+
+
+ +++++++++++++Test 2
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/2/output.ppm
+Reading Dataset/Test/2/input0.ppm
+Input Image Width 128 Height 64 Channels 3
+RInput Image Width 128 Height 64 Channels 3
+Reading File Dataset/Test/2/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.088000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.175000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.000000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.086000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.022720 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.042000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.096000 in mili-seconds
+0.016812 Passed
+Saving Convoluted image Dataset/Test/2/Myoutput.ppm 128 64
+
+
+ +++++++++++++Test 3
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/3/output.ppm
+Reading Dataset/Test/3/input0.ppm
+Input Image Width 5 Height 64 Channels 3
+RInput Image Width 5 Height 64 Channels 3
+Reading File Dataset/Test/3/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.077000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.012000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.000000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.030000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.019136 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.016000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.087000 in mili-seconds
+0.015789 Passed
+Saving Convoluted image Dataset/Test/3/Myoutput.ppm 5 64
+
+
+ +++++++++++++Test 4
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/4/output.ppm
+Reading Dataset/Test/4/input0.ppm
+Input Image Width 3 Height 64 Channels 3
+RInput Image Width 3 Height 64 Channels 3
+Reading File Dataset/Test/4/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.078000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.008000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.029000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.020160 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.015000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.102000 in mili-seconds
+0.035039 Passed
+Saving Convoluted image Dataset/Test/4/Myoutput.ppm 3 64
+
+
+ +++++++++++++Test 5
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/5/output.ppm
+Reading Dataset/Test/5/input0.ppm
+Input Image Width 128 Height 228 Channels 3
+RInput Image Width 128 Height 228 Channels 3
+Reading File Dataset/Test/5/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.107000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.574000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.237000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.039360 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.098000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.093000 in mili-seconds
+0.020634 Passed
+Saving Convoluted image Dataset/Test/5/Myoutput.ppm 128 228
+
+
+ +++++++++++++Test 6
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/6/output.ppm
+Reading Dataset/Test/6/input0.ppm
+Input Image Width 12 Height 28 Channels 3
+RInput Image Width 12 Height 28 Channels 3
+Reading File Dataset/Test/6/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 0.069000 in mili-seconds
+Convert pixel data to float Elapsed Time 0.031000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.050000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.020832 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.034000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.103000 in mili-seconds
+0.020606 Passed
+Saving Convoluted image Dataset/Test/6/Myoutput.ppm 12 28
+
+
+ +++++++++++++Test 7
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/7/output.ppm
+Reading Dataset/Test/7/input0.ppm
+Input Image Width 1024 Height 1024 Channels 3
+RInput Image Width 1024 Height 1024 Channels 3
+Reading File Dataset/Test/7/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 2.545000 in mili-seconds
+Convert pixel data to float Elapsed Time 39.373000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 5.431000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 0.818784 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 2.341000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 1.224000 in mili-seconds
+0.014793 Passed
+Saving Convoluted image Dataset/Test/7/Myoutput.ppm 1024 1024
+
+
+ +++++++++++++Test 8
+Running GPU Convolution Global Memory Version...
+Reading image data 
+Reading Dataset/Test/8/output.ppm
+Reading Dataset/Test/8/input0.ppm
+Input Image Width 1600 Height 1054 Channels 3
+RInput Image Width 1600 Height 1054 Channels 3
+Reading File Dataset/Test/8/input1.raw
+Convolution Operator Size 5 5
+Reading Data. Elapsed Time 4.723000 in mili-seconds
+Convert pixel data to float Elapsed Time 55.754000 in mili-seconds
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 8.448000 in mili-seconds
+Launching kernel
+-------->Convolution on Global Memory Kernel Elapsed Time*********** 1.392288 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 3.770000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 1.944000 in mili-seconds
+0.004459 Passed
+Saving Convoluted image Dataset/Test/8/Myoutput.ppm 1600 1054

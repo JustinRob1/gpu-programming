@@ -1,0 +1,110 @@
+
+
+ +++++++++++++Test 0
+Reading File Dataset/VectorAdd/Test/0/output.raw
+Reading File Dataset/VectorAdd/Test/0/input0.raw
+Reading File Dataset/VectorAdd/Test/0/input1.raw
+The input length is 16
+Importing data and creating memory on host Elapsed Time 0.095000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.050000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Reading File Dataset/VectorAdd/Test/1/output.raw
+Reading File Dataset/VectorAdd/Test/1/input0.raw
+Reading File Dataset/VectorAdd/Test/1/input1.raw
+The input length is 64
+Importing data and creating memory on host Elapsed Time 0.185000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.027000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Reading File Dataset/VectorAdd/Test/2/output.raw
+Reading File Dataset/VectorAdd/Test/2/input0.raw
+Reading File Dataset/VectorAdd/Test/2/input1.raw
+The input length is 93
+Importing data and creating memory on host Elapsed Time 0.203000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.034000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Reading File Dataset/VectorAdd/Test/3/output.raw
+Reading File Dataset/VectorAdd/Test/3/input0.raw
+Reading File Dataset/VectorAdd/Test/3/input1.raw
+The input length is 112
+Importing data and creating memory on host Elapsed Time 0.240000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.025000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Reading File Dataset/VectorAdd/Test/4/output.raw
+Reading File Dataset/VectorAdd/Test/4/input0.raw
+Reading File Dataset/VectorAdd/Test/4/input1.raw
+The input length is 1120
+Importing data and creating memory on host Elapsed Time 0.808000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.027000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Reading File Dataset/VectorAdd/Test/5/output.raw
+Reading File Dataset/VectorAdd/Test/5/input0.raw
+Reading File Dataset/VectorAdd/Test/5/input1.raw
+The input length is 9921
+Importing data and creating memory on host Elapsed Time 8.571000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.028000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Reading File Dataset/VectorAdd/Test/6/output.raw
+Reading File Dataset/VectorAdd/Test/6/input0.raw
+Reading File Dataset/VectorAdd/Test/6/input1.raw
+The input length is 1233
+Importing data and creating memory on host Elapsed Time 0.870000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.028000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/6/Myoutput.raw
+
+
+ +++++++++++++Test 7
+Reading File Dataset/VectorAdd/Test/7/output.raw
+Reading File Dataset/VectorAdd/Test/7/input0.raw
+Reading File Dataset/VectorAdd/Test/7/input1.raw
+The input length is 1033
+Importing data and creating memory on host Elapsed Time 0.726000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.027000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/7/Myoutput.raw
+
+
+ +++++++++++++Test 8
+Reading File Dataset/VectorAdd/Test/8/output.raw
+Reading File Dataset/VectorAdd/Test/8/input0.raw
+Reading File Dataset/VectorAdd/Test/8/input1.raw
+The input length is 4098
+Importing data and creating memory on host Elapsed Time 2.773000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.027000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/8/Myoutput.raw
+
+
+ +++++++++++++Test 9
+Reading File Dataset/VectorAdd/Test/9/output.raw
+Reading File Dataset/VectorAdd/Test/9/input0.raw
+Reading File Dataset/VectorAdd/Test/9/input1.raw
+The input length is 4018
+Importing data and creating memory on host Elapsed Time 2.486000 in mili-seconds
+--------------->Kernel execution time ******** Elapsed Time 0.033000 in mili-seconds
+0.000000 Passed
+Writing File Dataset/VectorAdd/Test/9/Myoutput.raw

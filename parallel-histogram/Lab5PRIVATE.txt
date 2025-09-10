@@ -1,0 +1,119 @@
+
+
+ +++++++++++++Test 0
+Running GPU Histogram...
+Reading File Dataset/Test/0/output.raw
+Reading File Dataset/Test/0/input.raw
+Importing data and creating memory on host Elapsed Time 0.652000 in mili-seconds
+The input length is 16
+Allocate GPU Memory Elapsed Time 0.002000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.031000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.011264 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.010240 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.040000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.138000 in mili-seconds
+Passed
+Writing File Dataset/Test/0/Myoutput.raw
+
+
+ +++++++++++++Test 1
+Running GPU Histogram...
+Reading File Dataset/Test/1/output.raw
+Reading File Dataset/Test/1/input.raw
+Importing data and creating memory on host Elapsed Time 0.942000 in mili-seconds
+The input length is 1024
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.015000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.010624 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.008736 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.033000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.116000 in mili-seconds
+Passed
+Writing File Dataset/Test/1/Myoutput.raw
+
+
+ +++++++++++++Test 2
+Running GPU Histogram...
+Reading File Dataset/Test/2/output.raw
+Reading File Dataset/Test/2/input.raw
+Importing data and creating memory on host Elapsed Time 0.754000 in mili-seconds
+The input length is 513
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.013000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.011264 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.008032 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.028000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.096000 in mili-seconds
+Passed
+Writing File Dataset/Test/2/Myoutput.raw
+
+
+ +++++++++++++Test 3
+Running GPU Histogram...
+Reading File Dataset/Test/3/output.raw
+Reading File Dataset/Test/3/input.raw
+Importing data and creating memory on host Elapsed Time 0.703000 in mili-seconds
+The input length is 511
+Allocate GPU Memory Elapsed Time 0.000000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.012000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.008832 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.007808 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.029000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.086000 in mili-seconds
+Passed
+Writing File Dataset/Test/3/Myoutput.raw
+
+
+ +++++++++++++Test 4
+Running GPU Histogram...
+Reading File Dataset/Test/4/output.raw
+Reading File Dataset/Test/4/input.raw
+Importing data and creating memory on host Elapsed Time 0.660000 in mili-seconds
+The input length is 1
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.011000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.009696 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.008192 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.030000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.091000 in mili-seconds
+Passed
+Writing File Dataset/Test/4/Myoutput.raw
+
+
+ +++++++++++++Test 5
+Running GPU Histogram...
+Reading File Dataset/Test/5/output.raw
+Reading File Dataset/Test/5/input.raw
+Importing data and creating memory on host Elapsed Time 92.541000 in mili-seconds
+The input length is 500000
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 0.522000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.020832 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.010688 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.035000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 0.170000 in mili-seconds
+Passed
+Writing File Dataset/Test/5/Myoutput.raw
+
+
+ +++++++++++++Test 6
+Running GPU Histogram...
+Reading File Dataset/Test/6/output.raw
+Reading File Dataset/Test/6/input.raw
+Importing data and creating memory on host Elapsed Time 914.801000 in mili-seconds
+The input length is 5000000
+Allocate GPU Memory Elapsed Time 0.001000 in mili-seconds
+Copying input memory to the GPU. Elapsed Time 4.561000 in mili-seconds
+Launching kernel
+-------->Histogram Kernel Elapsed Time*********** 0.205248 in mili-seconds
+-------->Convert Kernel Elapsed Time*********** 0.015456 in mili-seconds
+Copying output memory to the CPU. Elapsed Time 0.028000 in mili-seconds
+Freeing GPU Memory. Elapsed Time 1.065000 in mili-seconds
+Passed
+Writing File Dataset/Test/6/Myoutput.raw
